@@ -1,0 +1,144 @@
+{
+  "reference_rows": 4900,
+  "current_rows": 1000,
+  "total_features": 15,
+  "drifted_features": 5,
+  "dataset_drift_detected": true,
+  "features": [
+    {
+      "feature": "SeniorCitizen",
+      "type": "numeric",
+      "test": "KS + PSI",
+      "statistic": 0.0001,
+      "p_value": 1.0,
+      "psi": 0.0,
+      "drift_detected": false
+    },
+    {
+      "feature": "tenure",
+      "type": "numeric",
+      "test": "KS + PSI",
+      "statistic": 0.2713,
+      "p_value": 0.0,
+      "psi": 0.9505,
+      "drift_detected": true
+    },
+    {
+      "feature": "MonthlyCharges",
+      "type": "numeric",
+      "test": "KS + PSI",
+      "statistic": 0.2718,
+      "p_value": 0.0,
+      "psi": 0.4686,
+      "drift_detected": true
+    },
+    {
+      "feature": "TotalCharges",
+      "type": "numeric",
+      "test": "KS + PSI",
+      "statistic": 0.1311,
+      "p_value": 0.0,
+      "psi": 0.1027,
+      "drift_detected": true
+    },
+    {
+      "feature": "gender",
+      "type": "categorical",
+      "test": "Chi-Square",
+      "statistic": 0.1661,
+      "p_value": 0.683581,
+      "psi": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "Partner",
+      "type": "categorical",
+      "test": "Chi-Square",
+      "statistic": 0.0,
+      "p_value": 1.0,
+      "psi": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "Dependents",
+      "type": "categorical",
+      "test": "Chi-Square",
+      "statistic": 0.1446,
+      "p_value": 0.70374,
+      "psi": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "PhoneService",
+      "type": "categorical",
+      "test": "Chi-Square",
+      "statistic": 4.1414,
+      "p_value": 0.041847,
+      "psi": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "InternetService",
+      "type": "categorical",
+      "test": "Chi-Square",
+      "statistic": 162.0401,
+      "p_value": 0.0,
+      "psi": null,
+      "drift_detected": true
+    },
+    {
+      "feature": "OnlineSecurity",
+      "type": "categorical",
+      "test": "Chi-Square",
+      "statistic": 1.3659,
+      "p_value": 0.242521,
+      "psi": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "TechSupport",
+      "type": "categorical",
+      "test": "Chi-Square",
+      "statistic": 1.1394,
+      "p_value": 0.285779,
+      "psi": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "StreamingTV",
+      "type": "categorical",
+      "test": "Chi-Square",
+      "statistic": 0.5928,
+      "p_value": 0.44135,
+      "psi": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "Contract",
+      "type": "categorical",
+      "test": "Chi-Square",
+      "statistic": 169.8027,
+      "p_value": 0.0,
+      "psi": null,
+      "drift_detected": true
+    },
+    {
+      "feature": "PaperlessBilling",
+      "type": "categorical",
+      "test": "Chi-Square",
+      "statistic": 0.0162,
+      "p_value": 0.898724,
+      "psi": null,
+      "drift_detected": false
+    },
+    {
+      "feature": "PaymentMethod",
+      "type": "categorical",
+      "test": "Chi-Square",
+      "statistic": 0.5758,
+      "p_value": 0.901944,
+      "psi": null,
+      "drift_detected": false
+    }
+  ]
+}

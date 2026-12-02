@@ -1,0 +1,131 @@
+{
+  "model_name": "telecom-churn-xgb",
+  "random_seed": 42,
+  "n_optuna_trials": 35,
+  "best_params": {
+    "n_estimators": 234,
+    "max_depth": 3,
+    "learning_rate": 0.020205774340292543,
+    "subsample": 0.6515686006351855,
+    "colsample_bytree": 0.6273728264923008,
+    "min_child_weight": 9,
+    "reg_alpha": 0.027666237388782378,
+    "reg_lambda": 9.556471804836304,
+    "scale_pos_weight": 3.503458271947055
+  },
+  "best_cv_pr_auc": 0.5818276509853555,
+  "optimal_threshold": 0.26,
+  "val_best_profit": 1399000.0,
+  "val_metrics_at_05": {
+    "precision": 0.4613259668508287,
+    "recall": 0.7389380530973452,
+    "f1": 0.5680272108843537,
+    "roc_auc": 0.8280994930835982,
+    "pr_auc": 0.5719843846401648
+  },
+  "val_metrics_at_opt_threshold": {
+    "precision": 0.3348909657320872,
+    "recall": 0.9513274336283186,
+    "f1": 0.49539170506912444,
+    "roc_auc": 0.8280994930835982,
+    "pr_auc": 0.5719843846401648
+  },
+  "test_metrics": {
+    "precision": 0.31610044313146235,
+    "recall": 0.9469026548672567,
+    "f1": 0.4739756367663344,
+    "roc_auc": 0.8242331815448062,
+    "pr_auc": 0.4859171947470628
+  },
+  "test_confusion_matrix": [
+    [
+      361,
+      463
+    ],
+    [
+      12,
+      214
+    ]
+  ],
+  "test_expected_profit": 1373500.0,
+  "feature_names": [
+    "SeniorCitizen",
+    "tenure",
+    "MonthlyCharges",
+    "TotalCharges",
+    "charges_per_tenure_month",
+    "charge_delta_ratio",
+    "has_support",
+    "num_addon_services",
+    "gender_Female",
+    "gender_Male",
+    "Partner_No",
+    "Partner_Yes",
+    "Dependents_No",
+    "Dependents_Yes",
+    "PhoneService_No",
+    "PhoneService_Yes",
+    "InternetService_DSL",
+    "InternetService_Fiber optic",
+    "InternetService_No",
+    "OnlineSecurity_No",
+    "OnlineSecurity_Yes",
+    "TechSupport_No",
+    "TechSupport_Yes",
+    "StreamingTV_No",
+    "StreamingTV_Yes",
+    "Contract_Month-to-month",
+    "Contract_One year",
+    "Contract_Two year",
+    "PaperlessBilling_No",
+    "PaperlessBilling_Yes",
+    "PaymentMethod_Bank transfer",
+    "PaymentMethod_Credit card",
+    "PaymentMethod_Electronic check",
+    "PaymentMethod_Mailed check",
+    "tenure_group_0-12m",
+    "tenure_group_13-24m",
+    "tenure_group_25-48m",
+    "tenure_group_49m+"
+  ],
+  "top_5_shap_drivers": [
+    {
+      "feature": "Contract_Month-to-month",
+      "plain_description": "Month-to-month contract (no long-term lock-in)",
+      "mean_abs_shap": 0.693
+    },
+    {
+      "feature": "tenure",
+      "plain_description": "Customer tenure (months with company)",
+      "mean_abs_shap": 0.3287
+    },
+    {
+      "feature": "MonthlyCharges",
+      "plain_description": "Monthly bill amount",
+      "mean_abs_shap": 0.2667
+    },
+    {
+      "feature": "charges_per_tenure_month",
+      "plain_description": "Average monthly spend over tenure",
+      "mean_abs_shap": 0.2627
+    },
+    {
+      "feature": "PaymentMethod_Electronic check",
+      "plain_description": "Paying via electronic check",
+      "mean_abs_shap": 0.1217
+    }
+  ],
+  "shap_examples": {
+    "churner_prob": 0.882678747177124,
+    "non_churner_prob": 0.04141645506024361
+  },
+  "split_counts": {
+    "train": 4900,
+    "val": 1050,
+    "test": 1050
+  },
+  "mlflow_run_id": "0a5b60402c9e4089a7f80d731d17055f",
+  "mlflow_model_uri": "models:/m-0c4bdcecf76c45aa8396f30d2d84c0c8",
+  "mlflow_registered_version": "1",
+  "mlflow_alias": "production"
+}

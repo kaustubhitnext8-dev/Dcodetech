@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Telecom Churn Data Drift Report</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; margin: 32px; color: #0F172A; background: #F8FAFC; }
+  .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { border: 1px solid #CBD5E1; padding: 8px 12px; text-align: left; }
+  th { background: #1B4965; color: #FFFFFF; }
+</style>
+</head>
+<body>
+  <h1>Data Drift Monitoring Report (Training vs. Simulated Production Batch)</h1>
+  <div class="card">
+    <p><strong>Reference Sample:</strong> 4,900 training rows |
+       <strong>Current Batch:</strong> 1,000 rows |
+       <strong>Features Drifted:</strong> 5 / 15 |
+       <strong>Overall Dataset Drift:</strong> DETECTED</p>
+    <p>Simulated drift scenario: +12% to +25% MonthlyCharges inflation, shorter tenure (-20% to -50%), and higher Month-to-month / Fiber optic acquisition mix.</p>
+  </div>
+  <div class="card">
+    <table>
+      <thead><tr><th>Feature</th><th>Type</th><th>Test</th><th>Statistic</th><th>p-value</th><th>PSI</th><th>Status</th></tr></thead>
+      <tbody><tr style='background:#F0FDF4'><td>SeniorCitizen</td><td>numeric</td><td>KS + PSI</td><td>0.0001</td><td>1.0</td><td>0.0</td><td><strong>OK</strong></td></tr>
+<tr style='background:#FEF2F2'><td>tenure</td><td>numeric</td><td>KS + PSI</td><td>0.2713</td><td>0.0</td><td>0.9505</td><td><strong>DRIFT</strong></td></tr>
+<tr style='background:#FEF2F2'><td>MonthlyCharges</td><td>numeric</td><td>KS + PSI</td><td>0.2718</td><td>0.0</td><td>0.4686</td><td><strong>DRIFT</strong></td></tr>
+<tr style='background:#FEF2F2'><td>TotalCharges</td><td>numeric</td><td>KS + PSI</td><td>0.1311</td><td>0.0</td><td>0.1027</td><td><strong>DRIFT</strong></td></tr>
+<tr style='background:#F0FDF4'><td>gender</td><td>categorical</td><td>Chi-Square</td><td>0.1661</td><td>0.683581</td><td></td><td><strong>OK</strong></td></tr>
+<tr style='background:#F0FDF4'><td>Partner</td><td>categorical</td><td>Chi-Square</td><td>0.0</td><td>1.0</td><td></td><td><strong>OK</strong></td></tr>
+<tr style='background:#F0FDF4'><td>Dependents</td><td>categorical</td><td>Chi-Square</td><td>0.1446</td><td>0.70374</td><td></td><td><strong>OK</strong></td></tr>
+<tr style='background:#F0FDF4'><td>PhoneService</td><td>categorical</td><td>Chi-Square</td><td>4.1414</td><td>0.041847</td><td></td><td><strong>OK</strong></td></tr>
+<tr style='background:#FEF2F2'><td>InternetService</td><td>categorical</td><td>Chi-Square</td><td>162.0401</td><td>0.0</td><td></td><td><strong>DRIFT</strong></td></tr>
+<tr style='background:#F0FDF4'><td>OnlineSecurity</td><td>categorical</td><td>Chi-Square</td><td>1.3659</td><td>0.242521</td><td></td><td><strong>OK</strong></td></tr>
+<tr style='background:#F0FDF4'><td>TechSupport</td><td>categorical</td><td>Chi-Square</td><td>1.1394</td><td>0.285779</td><td></td><td><strong>OK</strong></td></tr>
+<tr style='background:#F0FDF4'><td>StreamingTV</td><td>categorical</td><td>Chi-Square</td><td>0.5928</td><td>0.44135</td><td></td><td><strong>OK</strong></td></tr>
+<tr style='background:#FEF2F2'><td>Contract</td><td>categorical</td><td>Chi-Square</td><td>169.8027</td><td>0.0</td><td></td><td><strong>DRIFT</strong></td></tr>
+<tr style='background:#F0FDF4'><td>PaperlessBilling</td><td>categorical</td><td>Chi-Square</td><td>0.0162</td><td>0.898724</td><td></td><td><strong>OK</strong></td></tr>
+<tr style='background:#F0FDF4'><td>PaymentMethod</td><td>categorical</td><td>Chi-Square</td><td>0.5758</td><td>0.901944</td><td></td><td><strong>OK</strong></td></tr></tbody>
+    </table>
+  </div>
+</body>
+</html>

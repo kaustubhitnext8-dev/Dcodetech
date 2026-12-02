@@ -1,0 +1,69 @@
+-- ============================================================================
+-- Power BI DAX Measures for Task 1: E-commerce Sales Dashboard
+-- Model tables: customers_clean, products_clean, orders_clean, order_items_clean
+-- Relationships (1-to-many, single direction):
+--   customers_clean[customer_id] -> orders_clean[customer_id]
+--   orders_clean[order_id]       -> order_items_clean[order_id]
+--   products_clean[product_id]   -> order_items_clean[product_id]
+-- ============================================================================
+
+Total Revenue =
+CALCULATE(
+    SUM(order_items_clean[revenue]),
+    orders_clean[order_status] = "Delivered"
+)
+
+Total Orders =
+DISTINCTCOUNT(orders_clean[order_id])
+
+Delivered Orders =
+CALCULATE(
+    DISTINCTCOUNT(orders_clean[order_id]),
+    orders_clean[order_status] = "Delivered"
+)
+
+Average Order Value =
+DIVIDE([Total Revenue], [Delivered Orders], 0)
+
+Repeat Customers =
+CALCULATE(
+    COUNTROWS(
+        FILTER(
+            VALUES(customers_clean[customer_id]),
+            CALCULATE(DISTINCTCOUNT(orders_clean[order_id])) > 1
+        )
+    )
+)
+
+Repeat Customer % =
+DIVIDE(
+    [Repeat Customers],
+    DISTINCTCOUNT(customers_clean[customer_id]),
+    0
+)
+
+Average Delivery Days =
+CALCULATE(
+    AVERAGE(orders_clean[delivery_days]),
+    orders_clean[order_status] = "Delivered"
+)
+
+Cancellation Rate % =
+DIVIDE(
+    CALCULATE(
+        DISTINCTCOUNT(orders_clean[order_id]),
+        orders_clean[order_status] = "Cancelled"
+    ),
+    [Total Orders],
+    0
+)
+
+Return Rate % =
+DIVIDE(
+    CALCULATE(
+        DISTINCTCOUNT(orders_clean[order_id]),
+        orders_clean[order_status] = "Returned"
+    ),
+    [Total Orders],
+    0
+)

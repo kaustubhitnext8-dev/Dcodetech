@@ -1,0 +1,440 @@
+{
+  "total_revenue": 312104994.41,
+  "total_orders": 15000,
+  "delivered_orders": 12906,
+  "average_order_value": 24182.94,
+  "repeat_customer_pct_all": 81.13,
+  "repeat_customer_pct_active": 85.4,
+  "avg_delivery_days": 7.96,
+  "top_10_pct_customer_count": 277,
+  "top_10_pct_revenue_share": 44.12,
+  "category_revenue": {
+    "Electronics": 201946356.9,
+    "Home & Kitchen": 39601257.3,
+    "Sports": 32158020.82,
+    "Fashion": 20941988.41,
+    "Beauty": 13375137.98,
+    "Books": 4082233.0
+  },
+  "state_revenue": {
+    "MH": 70000990.85,
+    "KA": 55267936.61,
+    "DL": 49789881.24,
+    "TN": 39363496.27,
+    "UP": 29076885.56,
+    "GJ": 28187444.72,
+    "WB": 23357957.42,
+    "RJ": 17060401.74
+  },
+  "q1_months": [
+    {
+      "month": "2023-01",
+      "delivered_orders": 533,
+      "monthly_revenue": 13242861.81,
+      "prev_month_revenue": NaN,
+      "mom_growth_pct": NaN
+    },
+    {
+      "month": "2023-02",
+      "delivered_orders": 496,
+      "monthly_revenue": 10640575.56,
+      "prev_month_revenue": 13242861.81,
+      "mom_growth_pct": -19.65
+    },
+    {
+      "month": "2023-03",
+      "delivered_orders": 532,
+      "monthly_revenue": 13701205.31,
+      "prev_month_revenue": 10640575.56,
+      "mom_growth_pct": 28.76
+    },
+    {
+      "month": "2023-04",
+      "delivered_orders": 534,
+      "monthly_revenue": 13573491.19,
+      "prev_month_revenue": 13701205.31,
+      "mom_growth_pct": -0.93
+    },
+    {
+      "month": "2023-05",
+      "delivered_orders": 575,
+      "monthly_revenue": 14194864.23,
+      "prev_month_revenue": 13573491.19,
+      "mom_growth_pct": 4.58
+    },
+    {
+      "month": "2023-06",
+      "delivered_orders": 533,
+      "monthly_revenue": 12435462.02,
+      "prev_month_revenue": 14194864.23,
+      "mom_growth_pct": -12.39
+    },
+    {
+      "month": "2023-07",
+      "delivered_orders": 513,
+      "monthly_revenue": 12841308.78,
+      "prev_month_revenue": 12435462.02,
+      "mom_growth_pct": 3.26
+    },
+    {
+      "month": "2023-08",
+      "delivered_orders": 577,
+      "monthly_revenue": 13501412.17,
+      "prev_month_revenue": 12841308.78,
+      "mom_growth_pct": 5.14
+    },
+    {
+      "month": "2023-09",
+      "delivered_orders": 505,
+      "monthly_revenue": 13510317.5,
+      "prev_month_revenue": 13501412.17,
+      "mom_growth_pct": 0.07
+    },
+    {
+      "month": "2023-10",
+      "delivered_orders": 530,
+      "monthly_revenue": 13011426.34,
+      "prev_month_revenue": 13510317.5,
+      "mom_growth_pct": -3.69
+    },
+    {
+      "month": "2023-11",
+      "delivered_orders": 544,
+      "monthly_revenue": 13973936.71,
+      "prev_month_revenue": 13011426.34,
+      "mom_growth_pct": 7.4
+    },
+    {
+      "month": "2023-12",
+      "delivered_orders": 537,
+      "monthly_revenue": 12399817.1,
+      "prev_month_revenue": 13973936.71,
+      "mom_growth_pct": -11.26
+    },
+    {
+      "month": "2024-01",
+      "delivered_orders": 561,
+      "monthly_revenue": 14019532.86,
+      "prev_month_revenue": 12399817.1,
+      "mom_growth_pct": 13.06
+    },
+    {
+      "month": "2024-02",
+      "delivered_orders": 496,
+      "monthly_revenue": 10707588.43,
+      "prev_month_revenue": 14019532.86,
+      "mom_growth_pct": -23.62
+    },
+    {
+      "month": "2024-03",
+      "delivered_orders": 545,
+      "monthly_revenue": 13112941.13,
+      "prev_month_revenue": 10707588.43,
+      "mom_growth_pct": 22.46
+    },
+    {
+      "month": "2024-04",
+      "delivered_orders": 547,
+      "monthly_revenue": 14687415.17,
+      "prev_month_revenue": 13112941.13,
+      "mom_growth_pct": 12.01
+    },
+    {
+      "month": "2024-05",
+      "delivered_orders": 554,
+      "monthly_revenue": 13459040.88,
+      "prev_month_revenue": 14687415.17,
+      "mom_growth_pct": -8.36
+    },
+    {
+      "month": "2024-06",
+      "delivered_orders": 511,
+      "monthly_revenue": 11822549.35,
+      "prev_month_revenue": 13459040.88,
+      "mom_growth_pct": -12.16
+    },
+    {
+      "month": "2024-07",
+      "delivered_orders": 579,
+      "monthly_revenue": 13937544.84,
+      "prev_month_revenue": 11822549.35,
+      "mom_growth_pct": 17.89
+    },
+    {
+      "month": "2024-08",
+      "delivered_orders": 535,
+      "monthly_revenue": 12885516.69,
+      "prev_month_revenue": 13937544.84,
+      "mom_growth_pct": -7.55
+    },
+    {
+      "month": "2024-09",
+      "delivered_orders": 512,
+      "monthly_revenue": 12092873.24,
+      "prev_month_revenue": 12885516.69,
+      "mom_growth_pct": -6.15
+    },
+    {
+      "month": "2024-10",
+      "delivered_orders": 532,
+      "monthly_revenue": 12201993.86,
+      "prev_month_revenue": 12092873.24,
+      "mom_growth_pct": 0.9
+    },
+    {
+      "month": "2024-11",
+      "delivered_orders": 555,
+      "monthly_revenue": 12754919.93,
+      "prev_month_revenue": 12201993.86,
+      "mom_growth_pct": 4.53
+    },
+    {
+      "month": "2024-12",
+      "delivered_orders": 570,
+      "monthly_revenue": 13396399.31,
+      "prev_month_revenue": 12754919.93,
+      "mom_growth_pct": 5.03
+    }
+  ],
+  "q2_top_products": [
+    {
+      "product_id": "P0021",
+      "product_name": "Electronics Item 21",
+      "category": "Electronics",
+      "total_units_sold": 405,
+      "total_revenue": 14338451.01,
+      "rank_within_category": 1
+    },
+    {
+      "product_id": "P0012",
+      "product_name": "Electronics Item 12",
+      "category": "Electronics",
+      "total_units_sold": 388,
+      "total_revenue": 13176593.51,
+      "rank_within_category": 2
+    },
+    {
+      "product_id": "P0022",
+      "product_name": "Electronics Item 22",
+      "category": "Electronics",
+      "total_units_sold": 355,
+      "total_revenue": 12713736.69,
+      "rank_within_category": 3
+    },
+    {
+      "product_id": "P0009",
+      "product_name": "Electronics Item 9",
+      "category": "Electronics",
+      "total_units_sold": 359,
+      "total_revenue": 12659083.28,
+      "rank_within_category": 4
+    },
+    {
+      "product_id": "P0007",
+      "product_name": "Electronics Item 7",
+      "category": "Electronics",
+      "total_units_sold": 367,
+      "total_revenue": 12360190.27,
+      "rank_within_category": 5
+    },
+    {
+      "product_id": "P0017",
+      "product_name": "Electronics Item 17",
+      "category": "Electronics",
+      "total_units_sold": 355,
+      "total_revenue": 12079062.17,
+      "rank_within_category": 6
+    },
+    {
+      "product_id": "P0005",
+      "product_name": "Electronics Item 5",
+      "category": "Electronics",
+      "total_units_sold": 356,
+      "total_revenue": 11802225.05,
+      "rank_within_category": 7
+    },
+    {
+      "product_id": "P0023",
+      "product_name": "Electronics Item 23",
+      "category": "Electronics",
+      "total_units_sold": 309,
+      "total_revenue": 10923049.87,
+      "rank_within_category": 8
+    },
+    {
+      "product_id": "P0002",
+      "product_name": "Electronics Item 2",
+      "category": "Electronics",
+      "total_units_sold": 314,
+      "total_revenue": 10669602.83,
+      "rank_within_category": 9
+    },
+    {
+      "product_id": "P0016",
+      "product_name": "Electronics Item 16",
+      "category": "Electronics",
+      "total_units_sold": 354,
+      "total_revenue": 10484129.18,
+      "rank_within_category": 10
+    }
+  ],
+  "q3_repeat": {
+    "total_registered_customers": 3000,
+    "active_customers": 2850,
+    "repeat_customers": 2434,
+    "repeat_pct_all_customers": 81.13,
+    "repeat_pct_active_customers": 85.4
+  },
+  "q4_delivery": [
+    {
+      "breakdown_type": "Category",
+      "group_name": "Fashion",
+      "avg_delivery_days": 8.01,
+      "slowest_rank": NaN,
+      "is_slowest_3_state": 0
+    },
+    {
+      "breakdown_type": "Category",
+      "group_name": "Sports",
+      "avg_delivery_days": 7.99,
+      "slowest_rank": NaN,
+      "is_slowest_3_state": 0
+    },
+    {
+      "breakdown_type": "Category",
+      "group_name": "Beauty",
+      "avg_delivery_days": 7.97,
+      "slowest_rank": NaN,
+      "is_slowest_3_state": 0
+    },
+    {
+      "breakdown_type": "Category",
+      "group_name": "Home & Kitchen",
+      "avg_delivery_days": 7.97,
+      "slowest_rank": NaN,
+      "is_slowest_3_state": 0
+    },
+    {
+      "breakdown_type": "Category",
+      "group_name": "Books",
+      "avg_delivery_days": 7.96,
+      "slowest_rank": NaN,
+      "is_slowest_3_state": 0
+    },
+    {
+      "breakdown_type": "Category",
+      "group_name": "Electronics",
+      "avg_delivery_days": 7.96,
+      "slowest_rank": NaN,
+      "is_slowest_3_state": 0
+    },
+    {
+      "breakdown_type": "State",
+      "group_name": "WB",
+      "avg_delivery_days": 8.14,
+      "slowest_rank": 1.0,
+      "is_slowest_3_state": 1
+    },
+    {
+      "breakdown_type": "State",
+      "group_name": "RJ",
+      "avg_delivery_days": 8.04,
+      "slowest_rank": 2.0,
+      "is_slowest_3_state": 1
+    },
+    {
+      "breakdown_type": "State",
+      "group_name": "UP",
+      "avg_delivery_days": 8.01,
+      "slowest_rank": 3.0,
+      "is_slowest_3_state": 1
+    },
+    {
+      "breakdown_type": "State",
+      "group_name": "MH",
+      "avg_delivery_days": 7.99,
+      "slowest_rank": 4.0,
+      "is_slowest_3_state": 0
+    },
+    {
+      "breakdown_type": "State",
+      "group_name": "DL",
+      "avg_delivery_days": 7.95,
+      "slowest_rank": 5.0,
+      "is_slowest_3_state": 0
+    },
+    {
+      "breakdown_type": "State",
+      "group_name": "TN",
+      "avg_delivery_days": 7.93,
+      "slowest_rank": 6.0,
+      "is_slowest_3_state": 0
+    },
+    {
+      "breakdown_type": "State",
+      "group_name": "GJ",
+      "avg_delivery_days": 7.91,
+      "slowest_rank": 7.0,
+      "is_slowest_3_state": 0
+    },
+    {
+      "breakdown_type": "State",
+      "group_name": "KA",
+      "avg_delivery_days": 7.88,
+      "slowest_rank": 8.0,
+      "is_slowest_3_state": 0
+    }
+  ],
+  "q7_payment_rates": [
+    {
+      "payment_method": "Net Banking",
+      "total_orders": 1055,
+      "delivered_orders": 904,
+      "cancelled_orders": 64,
+      "returned_orders": 53,
+      "cancellation_rate_pct": 6.07,
+      "return_rate_pct": 5.02,
+      "combined_cancel_return_rate_pct": 11.09
+    },
+    {
+      "payment_method": "COD",
+      "total_orders": 2705,
+      "delivered_orders": 2314,
+      "cancelled_orders": 171,
+      "returned_orders": 129,
+      "cancellation_rate_pct": 6.32,
+      "return_rate_pct": 4.77,
+      "combined_cancel_return_rate_pct": 11.09
+    },
+    {
+      "payment_method": "Debit Card",
+      "total_orders": 2251,
+      "delivered_orders": 1924,
+      "cancelled_orders": 126,
+      "returned_orders": 123,
+      "cancellation_rate_pct": 5.6,
+      "return_rate_pct": 5.46,
+      "combined_cancel_return_rate_pct": 11.06
+    },
+    {
+      "payment_method": "Credit Card",
+      "total_orders": 2976,
+      "delivered_orders": 2563,
+      "cancelled_orders": 177,
+      "returned_orders": 148,
+      "cancellation_rate_pct": 5.95,
+      "return_rate_pct": 4.97,
+      "combined_cancel_return_rate_pct": 10.92
+    },
+    {
+      "payment_method": "UPI",
+      "total_orders": 6013,
+      "delivered_orders": 5201,
+      "cancelled_orders": 359,
+      "returned_orders": 292,
+      "cancellation_rate_pct": 5.97,
+      "return_rate_pct": 4.86,
+      "combined_cancel_return_rate_pct": 10.83
+    }
+  ]
+}

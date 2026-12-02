@@ -1,0 +1,43 @@
+{
+  "name": "Dcodetech E-Commerce Executive Theme",
+  "dataColors": [
+    "#1B4965",
+    "#2A9D8F",
+    "#E76F51",
+    "#E9C46A",
+    "#5FA8D3",
+    "#264653",
+    "#F4A261",
+    "#6D597A"
+  ],
+  "background": "#F8FAFC",
+  "foreground": "#0F172A",
+  "tableAccent": "#1B4965",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#E2E8F0" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": { "solid": { "color": "#0F172A" } },
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 12
+          }
+        ]
+      }
+    }
+  }
+}
